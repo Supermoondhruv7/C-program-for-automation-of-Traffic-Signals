@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main()
+{
+int vehicles;
+printf("Enter the number of vehicles present");
+scanf("%d",&vehicles);
+if(vehicles>50)
+    {
+        printf("HEAVY TRAFFIC,");
+        printf(" GREEN LIGHT:GO,");
+        printf(" number of vehicles present:%d",vehicles);
+    }
+    else
+   {
+      printf("NO TRAFFIC");
+      printf("RED LIGHT:STOP");
+      printf("number of vehicles present:%d",vehicles);
+}
+return 0;
+}
